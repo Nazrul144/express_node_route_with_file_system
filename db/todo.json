@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Learn TypeScript",
+    "body": "Complete TypeScript basics and practice types, interfaces, and classes",
+    "createdAt": "2025-10-08T03:00:00Z"
+  },
+  {
+    "name": "Build REST API",
+    "body": "Use Node.js and Express to create a CRUD API for todo app",
+    "createdAt": "2025-10-08T04:00:00Z"
+  },
+  {
+    "name": "Read React Docs",
+    "body": "Go through React official documentation and hooks section",
+    "createdAt": "2025-10-07T10:30:00Z"
+  },
+  {
+    "name": "Learn Prisma",
+    "body": "Setup PostgreSQL with Prisma ORM and practice queries",
+    "createdAt": "2025-10-07T12:00:00Z"
+  },
+  {
+    "name": "Practice Algorithms",
+    "body": "Solve 5 problems on LeetCode related to arrays and strings",
+    "createdAt": "2025-10-08T05:00:00Z"
+  },
+  {
+    "name": "Refactor code",
+    "body": "Clean up old React project and optimize components",
+    "createdAt": "2025-10-08T06:00:00Z"
+  },
+  {
+    "name": "Learn Redux",
+    "body": "Understand state management and implement a small counter app",
+    "createdAt": "2025-10-07T15:00:00Z"
+  },
+  {
+    "name": "Study Node.js streams",
+    "body": "Learn how to read and write large files efficiently using streams",
+    "createdAt": "2025-10-08T07:00:00Z"
+  },
+  {
+    "name": "Setup Next.js project",
+    "body": "Create a blog website with SSR and Tailwind CSS",
+    "createdAt": "2025-10-07T18:00:00Z"
+  },
+  {
+    "name": "Debug API errors",
+    "body": "Investigate 500 errors in Express backend and fix them",
+    "createdAt": "2025-10-08T08:30:00Z"
+  }
+]
